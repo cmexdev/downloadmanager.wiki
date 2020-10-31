@@ -12,4 +12,4 @@ downloadmanager is a small program aiming to keep your C:\\Users\\{you}\\Downloa
 
 ## Up next
 
-**Setting up**.
+**[Setting up](https://github.com/cmexdev/downloadmanager/wiki/Setting-up)**.
